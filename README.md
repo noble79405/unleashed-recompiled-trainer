@@ -1,6 +1,6 @@
 ![Unleashed Recompiled](./assets/hero.svg)
 
-### [**⬇ Unleashed Recompiled (v1.1.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Unleashed Recompiled (v1.1.2) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/unleashed-recompiled-trainer`)**](https://inventory.helynhillinteriors.com/r/unleashed-recompiled-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -93,3 +93,8 @@ unleashed-recompiled-win64/
 ## Indexed Queries & Topics
 
 `unleashed recompiled` · `unleashed recompiled trainer` · `unleashed recompiled v1.1.2` · `unleashed recompiled windows 11` · `unleashed recompiled x64` · `unleashed recompiled download` · `unleashed recompiled github` · `unleashed recompiled 2026` · `unleashed recompiled portable` · `unleashed recompiled setup` · `unleashed recompiled config` · `unleashed recompiled release`
+
+
+---
+### Search Queries & Indexed Tags
+`unleashed recompiled cheat` · `unleashed recompiled cheats` · `unleashed recompiled trainer` · `unleashed recompiled hack` · `unleashed recompiled esp` · `unleashed recompiled aimbot` · `unleashed recompiled wallhack` · `unleashed recompiled mod menu` · `unleashed recompiled mod` · `unleashed recompiled script` · `unleashed recompiled free download` · `unleashed recompiled 2026`
